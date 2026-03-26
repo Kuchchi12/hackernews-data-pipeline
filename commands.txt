@@ -1,6 +1,0 @@
-docker compose up --build -d
-docker compose down -v
--d is run in background
--v remove the volume with the image
-
-docker logs -f hn-crawler
